@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang-mode="bi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Game Trắc nghiệm Hóa học — Chemistry ESL Glossary</title>
+  <meta name="description" content="Mini game trắc nghiệm 10 câu hỏi kiến thức căn bản về thuật ngữ Hóa học song ngữ Anh – Việt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">Chem</span>
+        <span class="brand-text">
+          <span class="brand-title">Chemistry ESL Glossary</span>
+          <span class="brand-sub">Hóa học 10 · Chương 1: Cấu tạo nguyên tử</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="quiz.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>Mini Game</span>
+        </a>
+        <button type="button" class="btn btn-outline" id="about-team-btn" aria-haspopup="dialog" aria-controls="about-team-modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Về chúng tôi</span>
+        </button>
+        <a class="btn btn-outline" href="handbook.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Sổ tay PDF</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container detail-main">
+    <nav class="breadcrumb" aria-label="Đường dẫn trang">
+      <a href="index.html">Trang chủ</a>
+      <span aria-hidden="true">›</span>
+      <strong>Mini Game Trắc nghiệm (10 câu)</strong>
+    </nav>
+
+    <section class="quiz-intro">
+      <h1>Mini Game Trắc nghiệm Hóa học (10 câu căn bản)</h1>
+      <p>Ôn tập nhanh 14 thuật ngữ Hóa học song ngữ Anh – Việt qua 10 câu hỏi trắc nghiệm cơ bản kèm giải thích chi tiết.</p>
+    </section>
+
+    <div id="quiz-app"></div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span>Dự án ESL Môn Hóa học – Khối 10 · Chương 1: Cấu tạo nguyên tử</span>
+      <span>14 thuật ngữ song ngữ Anh – Việt · <a href="quiz.html">Mini Game</a> · <a href="handbook.html">Xem &amp; In Sổ tay PDF</a></span>
+    </div>
+  </footer>
+  <div id="about-team-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">Nhóm thực hiện</span>
+          <h2 id="about-modal-title" class="modal-title">Về chúng tôi — Nhóm làm bài</h2>
+          <p class="modal-subtitle">Dự án ESL Môn Hóa học – Khối 10 · Chương 1: Cấu tạo nguyên tử</p>
+        </div>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="Đóng cửa sổ">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="team-leader-card">
+          <span class="team-avatar is-leader" aria-hidden="true">TN</span>
+          <div class="team-leader-info">
+            <span class="team-role-badge">Trưởng nhóm</span>
+            <div class="team-leader-name">Nguyễn Thảo Nguyên</div>
+          </div>
+        </div>
+
+        <div class="team-section-label">Thành viên (8)</div>
+        <ul class="team-members-grid">
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">BL</span>
+            <span class="team-member-name">Nguyễn Bảo Linh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">HB</span>
+            <span class="team-member-name">Nguyễn Cao Hoàng Bách</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">AK</span>
+            <span class="team-member-name">Nguyễn Anh Khôi</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">QC</span>
+            <span class="team-member-name">Bùi Lê Quỳnh Chi</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">DK</span>
+            <span class="team-member-name">Trần Duy Khánh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">NA</span>
+            <span class="team-member-name">Trần Ngọc Ánh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">TH</span>
+            <span class="team-member-name">Vũ Hải Trung Hiếu</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">TN</span>
+            <span class="team-member-name">Hoàng Bách Thảo Nguyên</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-modal-close>Đóng</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/terms-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
