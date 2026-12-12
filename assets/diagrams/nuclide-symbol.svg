@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Nuclide Symbol Diagram">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F0FDF4"/>
+    </linearGradient>
+    <filter id="sh3" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="dotBlue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6">
+      <circle cx="5" cy="5" r="4" fill="#2563EB"/>
+    </marker>
+    <marker id="dotRed" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6">
+      <circle cx="5" cy="5" r="4" fill="#DC2626"/>
+    </marker>
+    <marker id="dotTeal" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6">
+      <circle cx="5" cy="5" r="4" fill="#0E7490"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad3)"/>
+
+  <!-- Header -->
+  <text x="400" y="40" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Nuclide Symbol · Ký hiệu nguyên tử</text>
+  <text x="400" y="64" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Displays chemical symbol (X), mass number (A), and atomic number (Z) in one place</text>
+
+  <!-- Left Card: General Form -->
+  <g filter="url(#sh3)" transform="translate(44, 92)">
+    <rect width="340" height="348" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="340" height="42" rx="16" fill="#0F172A"/>
+    <rect y="26" width="340" height="16" fill="#0F172A"/>
+    <text x="170" y="27" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">General Notation · Ký hiệu chung</text>
+
+    <!-- Big A Z X -->
+    <text x="115" y="148" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="44" font-weight="700" fill="#2563EB">A</text>
+    <text x="115" y="228" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="44" font-weight="700" fill="#DC2626">Z</text>
+    <text x="128" y="205" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="104" font-weight="700" fill="#0F172A">X</text>
+
+    <!-- Callouts -->
+    <!-- A -->
+    <path d="M 85 110 L 85 78 L 155 78" stroke="#2563EB" stroke-width="2" fill="none" marker-start="url(#dotBlue)"/>
+    <text x="162" y="74" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8">Mass number (A = p + n)</text>
+    <text x="162" y="92" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Số khối</text>
+
+    <!-- X -->
+    <path d="M 205 170 L 238 170" stroke="#0E7490" stroke-width="2" fill="none" marker-start="url(#dotTeal)"/>
+    <text x="244" y="165" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0E7490">Symbol</text>
+    <text x="244" y="182" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Ký hiệu hóa học</text>
+
+    <!-- Z -->
+    <path d="M 96 240 L 96 278 L 146 278" stroke="#DC2626" stroke-width="2" fill="none" marker-start="url(#dotRed)"/>
+    <text x="152" y="274" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">Atomic number (Z = p)</text>
+    <text x="152" y="292" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Số hiệu nguyên tử</text>
+
+    <rect x="20" y="308" width="300" height="28" rx="8" fill="#F1F5F9"/>
+    <text x="170" y="326" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#334155">Neutrons (N) = A − Z</text>
+  </g>
+
+  <!-- Right Card: Chlorine Example -->
+  <g filter="url(#sh3)" transform="translate(416, 92)">
+    <rect width="340" height="348" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="340" height="42" rx="16" fill="#0E7490"/>
+    <rect y="26" width="340" height="16" fill="#0E7490"/>
+    <text x="170" y="27" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Example: Chlorine · Ví dụ: Clo</text>
+
+    <!-- Big 35 17 Cl -->
+    <g transform="translate(86, 56)">
+      <rect x="0" y="14" width="168" height="126" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+      <text x="58" y="64" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="36" font-weight="700" fill="#2563EB">35</text>
+      <text x="58" y="122" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="36" font-weight="700" fill="#DC2626">17</text>
+      <text x="66" y="108" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="700" fill="#0F172A">Cl</text>
+    </g>
+
+    <!-- Breakdown Rows -->
+    <g transform="translate(24, 214)">
+      <rect width="292" height="34" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+      <text x="14" y="22" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#991B1B">Z = 17</text>
+      <text x="278" y="22" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#B91C1C">17 protons &amp; 17 electrons</text>
+
+      <rect y="42" width="292" height="34" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+      <text x="14" y="64" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E40AF">A = 35</text>
+      <text x="278" y="64" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D4ED8">Mass number · Số khối = 35</text>
+
+      <rect y="84" width="292" height="34" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+      <text x="14" y="106" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">N = 35 − 17</text>
+      <text x="278" y="106" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#115E59">18 neutrons trong hạt nhân</text>
+    </g>
+  </g>
+</svg>

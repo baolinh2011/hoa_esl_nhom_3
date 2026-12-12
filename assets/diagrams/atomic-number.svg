@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Atomic Number Diagram">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <filter id="sh2" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad2)"/>
+
+  <!-- Header -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Atomic Number (Z) · Số hiệu nguyên tử</text>
+  <text x="400" y="62" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Z = Number of protons in nucleus = Position in the periodic table</text>
+
+  <!-- Top Mini Periodic Strip -->
+  <g transform="translate(150, 82)">
+    <!-- B (5) -->
+    <rect x="0" y="6" width="140" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#64748B">5</text>
+    <text x="70" y="54" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#475569">B</text>
+    <text x="70" y="70" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11" fill="#64748B">Boron</text>
+
+    <!-- C (6) Highlighted -->
+    <g filter="url(#sh2)">
+      <rect x="165" y="0" width="170" height="84" rx="12" fill="#0E7490" stroke="#0891B2" stroke-width="2"/>
+      <text x="180" y="24" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#FEF08A">6</text>
+      <text x="320" y="22" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#BAE6FD">Z = 6</text>
+      <text x="250" y="56" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">C</text>
+      <text x="250" y="74" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E0F2FE">Carbon</text>
+    </g>
+
+    <!-- N (7) -->
+    <rect x="360" y="6" width="140" height="72" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="374" y="28" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#64748B">7</text>
+    <text x="430" y="54" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#475569">N</text>
+    <text x="430" y="70" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11" fill="#64748B">Nitrogen</text>
+  </g>
+
+  <!-- Main Card -->
+  <g filter="url(#sh2)" transform="translate(60, 186)">
+    <rect width="680" height="264" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Left: Carbon Atom Model -->
+    <g transform="translate(185, 132)">
+      <!-- Electron shells -->
+      <circle r="102" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <circle r="66" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+      <!-- Nucleus backdrop -->
+      <circle r="38" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+      <!-- 6 Neutrons (slate) -->
+      <circle cx="-12" cy="-16" r="8.5" fill="#64748B"/>
+      <circle cx="14" cy="-14" r="8.5" fill="#64748B"/>
+      <circle cx="-20" cy="4" r="8.5" fill="#64748B"/>
+      <circle cx="20" cy="4" r="8.5" fill="#64748B"/>
+      <circle cx="-10" cy="20" r="8.5" fill="#64748B"/>
+      <circle cx="12" cy="18" r="8.5" fill="#64748B"/>
+      <!-- 6 Protons (red) -->
+      <circle cx="0" cy="-20" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="-14" cy="-5" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="10" cy="-4" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="-2" cy="8" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="-18" cy="14" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="16" cy="10" r="9" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+
+      <!-- 6 Electrons (cyan) -->
+      <circle cx="0" cy="-66" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="0" cy="66" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="-102" cy="0" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="102" cy="0" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="0" cy="-102" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="0" cy="102" r="6" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+    </g>
+
+    <!-- Callout line from Nucleus to Right Info -->
+    <path d="M 225 132 L 325 132" stroke="#DC2626" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="225" cy="132" r="4" fill="#DC2626"/>
+
+    <!-- Right Info Column -->
+    <g transform="translate(335, 34)">
+      <rect width="315" height="68" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5"/>
+      <circle cx="28" cy="34" r="12" fill="#DC2626"/>
+      <text x="28" y="39" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#FFFFFF">+</text>
+      <text x="52" y="29" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#991B1B">6 Protons → Z = 6</text>
+      <text x="52" y="50" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#B91C1C">6 proton trong hạt nhân Carbon</text>
+
+      <!-- Legend items -->
+      <g transform="translate(0, 86)">
+        <circle cx="16" cy="14" r="7" fill="#64748B"/>
+        <text x="34" y="18" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">6 Neutrons (0) · 6 neutron không mang điện</text>
+
+        <circle cx="16" cy="46" r="6" fill="#0E7490"/>
+        <text x="34" y="50" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">6 Electrons (−) · 6 electron (trung hòa điện)</text>
+      </g>
+
+      <rect y="156" width="315" height="44" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+      <text x="157" y="175" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">Order #6 in Periodic Table</text>
+      <text x="157" y="191" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#115E59">Số thứ tự ô nguyên tố trong bảng tuần hoàn</text>
+    </g>
+  </g>
+</svg>

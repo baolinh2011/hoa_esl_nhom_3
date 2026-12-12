@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Mass Spectrometry Diagram">
+  <defs>
+    <linearGradient id="bgGrad9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <filter id="sh9" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad9)"/>
+
+  <!-- Header -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Mass Spectrometry · Phương pháp phổ khối lượng</text>
+  <text x="400" y="61" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Ionize, separate, and measure the mass-to-charge ratio (m/z) of ions (e.g., NaCl)</text>
+
+  <!-- Top Flow: 4 Stages -->
+  <g filter="url(#sh9)" transform="translate(38, 82)">
+    <!-- Step 1 -->
+    <rect width="160" height="96" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+    <rect width="160" height="28" rx="12" fill="#4F46E5"/>
+    <rect y="16" width="160" height="12" fill="#4F46E5"/>
+    <text x="80" y="19" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">1. Ionization</text>
+    <text x="80" y="50" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Ion hóa mẫu NaCl</text>
+    <text x="80" y="70" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#4F46E5">Na⁺, ³⁵Cl⁺, ³⁷Cl⁺</text>
+
+    <path d="M 164 48 L 184 48" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrowIndigo)"/>
+
+    <!-- Step 2 -->
+    <g transform="translate(188, 0)">
+      <rect width="160" height="96" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <rect width="160" height="28" rx="12" fill="#0E7490"/>
+      <rect y="16" width="160" height="12" fill="#0E7490"/>
+      <text x="80" y="19" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">2. Acceleration</text>
+      <text x="80" y="50" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Gia tốc chùm ion</text>
+      <text x="80" y="70" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Electric field · Điện trường</text>
+    </g>
+
+    <path d="M 352 48 L 372 48" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrowIndigo)"/>
+
+    <!-- Step 3 -->
+    <g transform="translate(376, 0)">
+      <rect width="160" height="96" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <rect width="160" height="28" rx="12" fill="#0284C7"/>
+      <rect y="16" width="160" height="12" fill="#0284C7"/>
+      <text x="80" y="19" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">3. Deflection</text>
+      <text x="80" y="50" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Phân tách theo m/z</text>
+      <text x="80" y="70" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Magnetic field · Từ trường</text>
+    </g>
+
+    <path d="M 540 48 L 560 48" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrowIndigo)"/>
+
+    <!-- Step 4 -->
+    <g transform="translate(564, 0)">
+      <rect width="160" height="96" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <rect width="160" height="28" rx="12" fill="#059669"/>
+      <rect y="16" width="160" height="12" fill="#059669"/>
+      <text x="80" y="19" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">4. Detection</text>
+      <text x="80" y="50" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Đo phổ khối lượng</text>
+      <text x="80" y="70" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Identify ions · Xác định ion</text>
+    </g>
+  </g>
+
+  <!-- Bottom Card: Mass Spectrum Chart -->
+  <g filter="url(#sh9)" transform="translate(48, 200)">
+    <rect width="704" height="252" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="28" y="30" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Sample Mass Spectrum · Phổ khối lượng minh họa (NaCl)</text>
+
+    <!-- Grid lines -->
+    <line x1="90" y1="60" x2="660" y2="60" stroke="#F1F5F9" stroke-width="1"/>
+    <line x1="90" y1="100" x2="660" y2="100" stroke="#F1F5F9" stroke-width="1"/>
+    <line x1="90" y1="140" x2="660" y2="140" stroke="#F1F5F9" stroke-width="1"/>
+    <line x1="90" y1="180" x2="660" y2="180" stroke="#F1F5F9" stroke-width="1"/>
+
+    <!-- Axes -->
+    <line x1="90" y1="54" x2="90" y2="205" stroke="#334155" stroke-width="2"/>
+    <line x1="90" y1="205" x2="665" y2="205" stroke="#334155" stroke-width="2"/>
+
+    <!-- Y-Axis Label -->
+    <text x="38" y="132" transform="rotate(-90 38 132)" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Relative Intensity (%)</text>
+    <text x="80" y="64" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">100</text>
+    <text x="80" y="136" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">50</text>
+    <text x="80" y="208" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">0</text>
+
+    <!-- Peak 1: 23Na+ -->
+    <rect x="195" y="75" width="16" height="130" rx="3" fill="#4F46E5"/>
+    <text x="203" y="66" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#3730A3">²³Na⁺</text>
+    <text x="203" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#334155">23</text>
+
+    <!-- Peak 2: 35Cl+ -->
+    <rect x="348" y="62" width="16" height="143" rx="3" fill="#0E7490"/>
+    <text x="356" y="53" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#155E75">³⁵Cl⁺</text>
+    <text x="356" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#334155">35</text>
+
+    <!-- Peak 3: 37Cl+ -->
+    <rect x="388" y="154" width="16" height="51" rx="3" fill="#0284C7"/>
+    <text x="396" y="145" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#0369A1">³⁷Cl⁺</text>
+    <text x="396" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#334155">37</text>
+
+    <!-- Peak 4: NaCl+ -->
+    <rect x="556" y="122" width="16" height="83" rx="3" fill="#059669"/>
+    <text x="564" y="113" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#047857">NaCl⁺</text>
+    <text x="564" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#334155">58</text>
+
+    <!-- X-Axis Label -->
+    <text x="380" y="242" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Mass-to-charge ratio (m/z) · Tỉ lệ khối lượng trên điện tích</text>
+  </g>
+</svg>

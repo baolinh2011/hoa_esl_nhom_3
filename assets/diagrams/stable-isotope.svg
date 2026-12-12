@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Stable Isotopes of Hydrogen Diagram">
+  <defs>
+    <linearGradient id="bgGrad5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <filter id="sh5" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad5)"/>
+
+  <!-- Header -->
+  <text x="400" y="40" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Stable Isotope · Đồng vị bền</text>
+  <text x="400" y="64" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">No radioactive decay experimentally detected · Không có sự phân rã phóng xạ</text>
+
+  <!-- Card 1: Protium -->
+  <g filter="url(#sh5)" transform="translate(54, 92)">
+    <rect width="328" height="296" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+    <rect width="328" height="48" rx="16" fill="#059669"/>
+    <rect y="32" width="328" height="16" fill="#059669"/>
+    <text x="164" y="30" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Protium (¹₁H)</text>
+
+    <!-- Atom Diagram -->
+    <g transform="translate(164, 142)">
+      <circle r="68" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4"/>
+      <!-- 1 Proton -->
+      <circle cx="0" cy="0" r="15" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#FFFFFF">p⁺</text>
+      <!-- 1 Electron -->
+      <circle cx="68" cy="0" r="7" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="68" y="20" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#0E7490">e⁻</text>
+    </g>
+
+    <text x="164" y="238" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">1 proton · 0 neutrons (~99.98%)</text>
+    <rect x="34" y="252" width="260" height="30" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="164" y="272" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#047857">✓ Stable · Đồng vị bền</text>
+  </g>
+
+  <!-- Card 2: Deuterium -->
+  <g filter="url(#sh5)" transform="translate(418, 92)">
+    <rect width="328" height="296" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+    <rect width="328" height="48" rx="16" fill="#059669"/>
+    <rect y="32" width="328" height="16" fill="#059669"/>
+    <text x="164" y="30" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Deuterium (²₁H)</text>
+
+    <!-- Atom Diagram -->
+    <g transform="translate(164, 142)">
+      <circle r="68" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4"/>
+      <!-- 1 Proton + 1 Neutron -->
+      <circle cx="-11" cy="0" r="14" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="-11" y="5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">p⁺</text>
+      <circle cx="13" cy="0" r="14" fill="#64748B" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="13" y="5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">n⁰</text>
+      <!-- 1 Electron -->
+      <circle cx="68" cy="0" r="7" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="68" y="20" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#0E7490">e⁻</text>
+    </g>
+
+    <text x="164" y="238" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">1 proton · 1 neutron (~0.02%)</text>
+    <rect x="34" y="252" width="260" height="30" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="164" y="272" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#047857">✓ Stable · Đồng vị bền</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="54" y="408" width="692" height="48" rx="12" fill="#064E3B"/>
+  <text x="400" y="430" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Protium and Deuterium are two stable isotopes of Hydrogen</text>
+  <text x="400" y="447" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#A7F3D0">Protium và Deuterium là hai đồng vị bền của nguyên tố Hydrogen</text>
+</svg>

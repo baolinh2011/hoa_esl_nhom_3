@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Isotopes of Carbon Diagram">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <filter id="sh4" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad4)"/>
+
+  <!-- Header -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Isotope · Đồng vị (Carbon Isotopes)</text>
+  <text x="400" y="62" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Same number of protons (6p⁺), different numbers of neutrons (6n⁰, 7n⁰, 8n⁰)</text>
+
+  <!-- Card 1: Carbon-12 -->
+  <g filter="url(#sh4)" transform="translate(46, 88)">
+    <rect width="218" height="292" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="218" height="46" rx="16" fill="#0E7490"/>
+    <rect y="30" width="218" height="16" fill="#0E7490"/>
+    <text x="109" y="29" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Carbon-12 (¹²₆C)</text>
+
+    <!-- Atom Diagram -->
+    <g transform="translate(109, 134)">
+      <circle r="66" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <circle r="44" fill="none" stroke="#E2E8F0" stroke-width="1.4"/>
+      <circle r="27" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+      <!-- 6 neutrons -->
+      <circle cx="-10" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="10" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="-14" cy="4" r="5.5" fill="#64748B"/>
+      <circle cx="14" cy="4" r="5.5" fill="#64748B"/>
+      <circle cx="-8" cy="14" r="5.5" fill="#64748B"/>
+      <circle cx="8" cy="14" r="5.5" fill="#64748B"/>
+      <!-- 6 protons -->
+      <circle cx="0" cy="-14" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-10" cy="-3" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="9" cy="-3" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="0" cy="6" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-11" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="11" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <!-- Electrons -->
+      <circle cx="0" cy="-44" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="44" r="4" fill="#0E7490"/>
+      <circle cx="66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="-66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="-66" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="66" r="4" fill="#0E7490"/>
+    </g>
+
+    <rect x="20" y="218" width="178" height="24" rx="6" fill="#FEF2F2"/>
+    <text x="109" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">6 Protons</text>
+    <rect x="20" y="248" width="178" height="24" rx="6" fill="#F1F5F9"/>
+    <text x="109" y="264" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155">6 Neutrons</text>
+  </g>
+
+  <!-- Card 2: Carbon-13 -->
+  <g filter="url(#sh4)" transform="translate(291, 88)">
+    <rect width="218" height="292" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="218" height="46" rx="16" fill="#0E7490"/>
+    <rect y="30" width="218" height="16" fill="#0E7490"/>
+    <text x="109" y="29" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Carbon-13 (¹³₆C)</text>
+
+    <g transform="translate(109, 134)">
+      <circle r="66" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <circle r="44" fill="none" stroke="#E2E8F0" stroke-width="1.4"/>
+      <circle r="27" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+      <!-- 7 neutrons -->
+      <circle cx="-11" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="11" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="-16" cy="2" r="5.5" fill="#64748B"/>
+      <circle cx="16" cy="2" r="5.5" fill="#64748B"/>
+      <circle cx="-8" cy="14" r="5.5" fill="#64748B"/>
+      <circle cx="8" cy="14" r="5.5" fill="#64748B"/>
+      <circle cx="0" cy="-2" r="5.5" fill="#334155"/>
+      <!-- 6 protons -->
+      <circle cx="0" cy="-15" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-10" cy="-4" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="10" cy="-4" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="0" cy="7" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-12" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="12" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <!-- Electrons -->
+      <circle cx="0" cy="-44" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="44" r="4" fill="#0E7490"/>
+      <circle cx="66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="-66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="-66" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="66" r="4" fill="#0E7490"/>
+    </g>
+
+    <rect x="20" y="218" width="178" height="24" rx="6" fill="#FEF2F2"/>
+    <text x="109" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">6 Protons</text>
+    <rect x="20" y="248" width="178" height="24" rx="6" fill="#FEF3C7" stroke="#FCD34D"/>
+    <text x="109" y="264" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">7 Neutrons (+1n)</text>
+  </g>
+
+  <!-- Card 3: Carbon-14 -->
+  <g filter="url(#sh4)" transform="translate(536, 88)">
+    <rect width="218" height="292" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="218" height="46" rx="16" fill="#0E7490"/>
+    <rect y="30" width="218" height="16" fill="#0E7490"/>
+    <text x="109" y="29" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Carbon-14 (¹⁴₆C)</text>
+
+    <g transform="translate(109, 134)">
+      <circle r="66" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <circle r="44" fill="none" stroke="#E2E8F0" stroke-width="1.4"/>
+      <circle r="27" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+      <!-- 8 neutrons -->
+      <circle cx="-12" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="12" cy="-12" r="5.5" fill="#64748B"/>
+      <circle cx="-17" cy="2" r="5.5" fill="#64748B"/>
+      <circle cx="17" cy="2" r="5.5" fill="#64748B"/>
+      <circle cx="-9" cy="15" r="5.5" fill="#64748B"/>
+      <circle cx="9" cy="15" r="5.5" fill="#64748B"/>
+      <circle cx="0" cy="-2" r="5.5" fill="#334155"/>
+      <circle cx="0" cy="17" r="5.5" fill="#334155"/>
+      <!-- 6 protons -->
+      <circle cx="0" cy="-15" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-10" cy="-4" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="10" cy="-4" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="0" cy="7" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="-12" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <circle cx="12" cy="10" r="6" fill="#DC2626" stroke="#FFF" stroke-width="1"/>
+      <!-- Electrons -->
+      <circle cx="0" cy="-44" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="44" r="4" fill="#0E7490"/>
+      <circle cx="66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="-66" cy="0" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="-66" r="4" fill="#0E7490"/>
+      <circle cx="0" cy="66" r="4" fill="#0E7490"/>
+    </g>
+
+    <rect x="20" y="218" width="178" height="24" rx="6" fill="#FEF2F2"/>
+    <text x="109" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">6 Protons</text>
+    <rect x="20" y="248" width="178" height="24" rx="6" fill="#FEF3C7" stroke="#FCD34D"/>
+    <text x="109" y="264" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">8 Neutrons (+2n)</text>
+  </g>
+
+  <!-- Footer Banner -->
+  <rect x="46" y="402" width="708" height="52" rx="12" fill="#0F172A"/>
+  <text x="400" y="425" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Same Protons (Z = 6) · Different Neutrons</text>
+  <text x="400" y="444" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Cùng số proton · Khác số neutron trong hạt nhân</text>
+</svg>

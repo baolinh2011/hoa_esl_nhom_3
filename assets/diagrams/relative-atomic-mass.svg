@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Relative Atomic Mass Diagram">
+  <defs>
+    <linearGradient id="bgGrad7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F0F9FF"/>
+    </linearGradient>
+    <filter id="sh7" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad7)"/>
+
+  <!-- Header -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Relative Atomic Mass · Nguyên tử khối</text>
+  <text x="400" y="62" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Expressed in atomic mass units (amu / u), based on Carbon-12 standard</text>
+
+  <!-- Top Card: 1 amu definition -->
+  <g filter="url(#sh7)" transform="translate(48, 86)">
+    <rect width="704" height="176" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Pie of 12 wedges on Left -->
+    <g transform="translate(128, 88)">
+      <circle r="62" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+      <!-- 12 divider lines -->
+      <line x1="0" y1="0" x2="0" y2="-62" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="31" y2="-53.7" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="53.7" y2="-31" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="62" y2="0" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="53.7" y2="31" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="31" y2="53.7" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="0" y2="62" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="-31" y2="53.7" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="-53.7" y2="31" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="-62" y2="0" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="-53.7" y2="-31" stroke="#0284C7" stroke-width="1.2"/>
+      <line x1="0" y1="0" x2="-31" y2="-53.7" stroke="#0284C7" stroke-width="1.2"/>
+      <!-- 1 highlighted wedge (top right: 0 to 30 deg) -->
+      <path d="M 0 0 L 0 -62 A 62 62 0 0 1 31 -53.7 Z" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+      <circle r="20" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">¹²C</text>
+    </g>
+
+    <!-- Right Text of Top Card -->
+    <g transform="translate(226, 36)">
+      <rect width="176" height="30" rx="8" fill="#FEF3C7" stroke="#FBBF24"/>
+      <text x="88" y="20" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#92400E">1 amu (u) = 1/12 of ¹²C</text>
+
+      <text x="0" y="62" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Standard Reference: Carbon-12 atom = 12 amu</text>
+      <text x="0" y="86" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">1 đơn vị khối lượng nguyên tử (amu) bằng 1/12 khối lượng nguyên tử ¹²C</text>
+      <text x="0" y="110" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="#0E7490">1 amu ≈ 1.6605 × 10⁻²⁷ kg</text>
+    </g>
+  </g>
+
+  <!-- Bottom Card: Carbon Atomic Mass Example -->
+  <g filter="url(#sh7)" transform="translate(48, 282)">
+    <rect width="704" height="170" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="28" y="34" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">Example: Atomic Mass of Carbon · Ví dụ: Khối lượng nguyên tử của Carbon</text>
+
+    <!-- Natural Abundance Bar -->
+    <g transform="translate(28, 54)">
+      <rect width="600" height="34" rx="8" fill="#0E7490"/>
+      <rect x="602" width="46" height="34" rx="6" fill="#F59E0B"/>
+      <text x="300" y="22" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">¹²C (12 amu) · 98.9%</text>
+      <text x="625" y="21" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#78350F">1.1%</text>
+      <text x="625" y="48" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#B45309">¹³C (13.003 amu)</text>
+    </g>
+
+    <!-- Formula Result -->
+    <rect x="28" y="108" width="648" height="44" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="352" y="127" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="700" fill="#0F766E">Average Atomic Mass of C ≈ (12 × 0.989) + (13.003 × 0.011) = 12.011 amu</text>
+    <text x="352" y="144" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#115E59">Khối lượng nguyên tử của carbon bằng khoảng 12,011 đơn vị khối lượng nguyên tử</text>
+  </g>
+</svg>

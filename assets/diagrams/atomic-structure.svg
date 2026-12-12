@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Atomic Structure Model Diagram">
+  <defs>
+    <linearGradient id="bgGrad8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <filter id="sh8" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="16" fill="url(#bgGrad8)"/>
+
+  <!-- Header -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Atomic Structure · Mô hình cấu tạo nguyên tử</text>
+  <text x="400" y="62" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#475569">Central nucleus (protons &amp; neutrons) surrounded by electron shells</text>
+
+  <!-- Main Card -->
+  <g filter="url(#sh8)" transform="translate(42, 82)">
+    <rect width="716" height="368" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Center Atom Model -->
+    <g transform="translate(358, 184)">
+      <!-- Shell 2 (L) -->
+      <circle r="138" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 4"/>
+      <!-- Shell 1 (K) -->
+      <circle r="86" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+      <!-- Nucleus Glow -->
+      <circle r="42" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+      <!-- Nucleus particles (Carbon) -->
+      <circle cx="-11" cy="-14" r="8" fill="#64748B"/>
+      <circle cx="12" cy="-14" r="8" fill="#64748B"/>
+      <circle cx="-18" cy="4" r="8" fill="#64748B"/>
+      <circle cx="18" cy="4" r="8" fill="#64748B"/>
+      <circle cx="-8" cy="18" r="8" fill="#64748B"/>
+      <circle cx="10" cy="18" r="8" fill="#64748B"/>
+      <circle cx="0" cy="-18" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="-12" cy="-4" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="11" cy="-4" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="0" cy="7" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="-14" cy="11" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="14" cy="11" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+
+      <!-- Electrons -->
+      <g>
+        <circle cx="0" cy="-86" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="0" y="-82" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+        <circle cx="0" cy="86" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="0" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+        <circle cx="-138" cy="0" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="-138" y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+        <circle cx="138" cy="0" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="138" y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+        <circle cx="0" cy="-138" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="0" y="-134" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+        <circle cx="0" cy="138" r="8" fill="#0E7490" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="0" y="142" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">−</text>
+      </g>
+    </g>
+
+    <!-- Left Labels -->
+    <!-- Proton -->
+    <path d="M 192 92 L 240 92 L 340 164" stroke="#DC2626" stroke-width="1.8" fill="none"/>
+    <rect x="24" y="66" width="168" height="52" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+    <circle cx="42" cy="92" r="8" fill="#DC2626"/>
+    <text x="58" y="88" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#991B1B">Proton (+)</text>
+    <text x="58" y="106" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#B91C1C">Mang điện tích dương</text>
+
+    <!-- Neutron -->
+    <path d="M 192 268 L 245 268 L 340 198" stroke="#64748B" stroke-width="1.8" fill="none"/>
+    <rect x="24" y="242" width="168" height="52" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <circle cx="42" cy="268" r="8" fill="#64748B"/>
+    <text x="58" y="264" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">Neutron (0)</text>
+    <text x="58" y="282" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Không mang điện</text>
+
+    <!-- Right Labels -->
+    <!-- Electron Shells -->
+    <path d="M 480 116 L 524 92" stroke="#64748B" stroke-width="1.8" fill="none"/>
+    <rect x="524" y="66" width="168" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="540" y="88" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Electron shells</text>
+    <text x="540" y="106" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#475569">Các lớp vỏ electron</text>
+
+    <!-- Electron -->
+    <path d="M 504 184 L 524 184" stroke="#0E7490" stroke-width="1.8" fill="none"/>
+    <rect x="524" y="158" width="168" height="52" rx="10" fill="#ECFEFF" stroke="#A5F3FC"/>
+    <circle cx="542" cy="184" r="8" fill="#0E7490"/>
+    <text x="558" y="180" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#155E75">Electron (−)</text>
+    <text x="558" y="198" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#0E7490">Mang điện tích âm</text>
+
+    <!-- Nucleus -->
+    <path d="M 398 206 L 460 268 L 524 268" stroke="#B91C1C" stroke-width="1.8" fill="none"/>
+    <rect x="524" y="242" width="168" height="52" rx="10" fill="#FFF7ED" stroke="#FED7AA"/>
+    <text x="540" y="264" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#9A3412">Nucleus (Hạt nhân)</text>
+    <text x="540" y="282" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#C2410C">Tâm nguyên tử (p + n)</text>
+  </g>
+</svg>

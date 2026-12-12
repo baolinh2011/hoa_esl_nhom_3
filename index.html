@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang-mode="bi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chemistry ESL Glossary — Từ điển Thuật ngữ Hóa học Song ngữ Anh – Việt</title>
+  <meta name="description" content="Website tra cứu 14 thuật ngữ Hóa học lớp 10 song ngữ Anh – Việt kèm phiên âm IPA, hình ảnh minh họa trực quan, ví dụ và nguồn tham khảo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">Chem</span>
+        <span class="brand-text">
+          <span class="brand-title">Chemistry ESL Glossary</span>
+          <span class="brand-sub">Hóa học 10 · Chương 1: Cấu tạo nguyên tử</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline" id="about-team-btn" aria-haspopup="dialog" aria-controls="about-team-modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Về chúng tôi</span>
+        </button>
+        <a class="btn btn-outline" href="handbook.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Sổ tay PDF</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-kicker">Dự án ESL Môn Hóa học – Khối 10 · Chương 1: Cấu tạo nguyên tử</div>
+        <h1>Từ điển Thuật ngữ Hóa học Song ngữ Anh – Việt</h1>
+        <p class="hero-lead lang-vi-only">Khám phá 14 thuật ngữ Hóa học trọng tâm kèm phiên âm IPA chuẩn, sơ đồ và hình ảnh minh họa trực quan, định nghĩa đối chiếu Anh – Việt, ví dụ ngữ cảnh và nguồn tham khảo tin cậy.</p>
+        <p class="hero-lead lang-en-only">Explore 14 core Chemistry terms with IPA pronunciation audio, visual diagrams &amp; scientific illustrations, bilingual definitions, contextual examples, and verified references.</p>
+        <div class="hero-stats">
+          <span class="stat-chip">14 thuật ngữ song ngữ</span>
+          <span class="stat-chip">10 sơ đồ khoa học + 4 ảnh minh họa</span>
+          <span class="stat-chip">Phát âm tiếng Anh &amp; Xuất Sổ tay PDF</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Tìm kiếm và lọc thuật ngữ">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="term-search" class="search-input" type="search" placeholder="Tìm theo từ tiếng Anh, tiếng Việt hoặc định nghĩa (VD: isotope, đồng vị, nóng chảy)..." autocomplete="off">
+          <button id="search-clear" class="search-clear" type="button" aria-label="Xóa từ khóa">×</button>
+        </div>
+        <div id="result-count" class="result-count">Hiển thị 14 / 14 thuật ngữ</div>
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="Lọc theo nhóm chủ đề">
+        <button type="button" class="filter-pill is-active" data-filter-cat="all">Tất cả (14)</button>
+        <button type="button" class="filter-pill" data-filter-cat="structure">Nguyên tố &amp; Cấu tạo (5)</button>
+        <button type="button" class="filter-pill" data-filter-cat="isotopes">Đồng vị &amp; Khối lượng (5)</button>
+        <button type="button" class="filter-pill" data-filter-cat="properties">Tính chất (4)</button>
+      </div>
+    </section>
+
+    <section id="terms-grid" class="terms-grid" aria-label="Danh sách thuật ngữ">
+      <a class="term-card" href="terms/chemical-element.html" data-category="structure" data-search="01 Chemical element Nguyên tố hóa học /ˌkem.ɪ.kəl ˈel.ɪ.mənt/ Elements &amp; Structure Nguyên tố &amp; Cấu tạo A substance that cannot be broken down into any simpler chemical substances and is made of atoms all of the same type (atoms that have the same nuclear charge). Một chất không thể bị phân tách thành các chất hóa học đơn giản hơn và được cấu tạo từ các nguyên tử cùng loại (những nguyên tử có cùng số đơn vị điện tích hạt nhân).">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/chemical-element.svg" alt="Chemical element (Nguyên tố hóa học)" loading="lazy">
+          <span class="card-number">#01</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Nguyên tố &amp; Cấu tạo</span>
+            <span class="lang-en-only">Elements &amp; Structure</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Chemical element</h2>
+          <p class="card-title-vi">Nguyên tố hóa học</p>
+          <div class="card-ipa">/ˌkem.ɪ.kəl ˈel.ɪ.mənt/</div>
+          <p class="card-excerpt lang-en-only">A substance that cannot be broken down into any simpler chemical substances and is made of atoms all of the same type (atoms that have the same nuclear charge).</p>
+          <p class="card-excerpt lang-vi-only">Một chất không thể bị phân tách thành các chất hóa học đơn giản hơn và được cấu tạo từ các nguyên tử cùng loại (những nguyên tử có cùng số đơn vị điện tích hạt nhân).</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/atomic-number.html" data-category="structure" data-search="02 Atomic number Số hiệu nguyên tử /əˈtɒm.ɪk ˈnʌm.bər/ Elements &amp; Structure Nguyên tố &amp; Cấu tạo The number of protons found in the nucleus of an atom of a particular chemical element, used as a way of listing the chemical elements in order in the periodic table. Là số proton có trong hạt nhân của nguyên tử một nguyên tố, đồng thời chính là số thứ tự của nguyên tố đó trong bảng tuần hoàn.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/atomic-number.svg" alt="Atomic number (Số hiệu nguyên tử)" loading="lazy">
+          <span class="card-number">#02</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Nguyên tố &amp; Cấu tạo</span>
+            <span class="lang-en-only">Elements &amp; Structure</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Atomic number</h2>
+          <p class="card-title-vi">Số hiệu nguyên tử</p>
+          <div class="card-ipa">/əˈtɒm.ɪk ˈnʌm.bər/</div>
+          <p class="card-excerpt lang-en-only">The number of protons found in the nucleus of an atom of a particular chemical element, used as a way of listing the chemical elements in order in the periodic table.</p>
+          <p class="card-excerpt lang-vi-only">Là số proton có trong hạt nhân của nguyên tử một nguyên tố, đồng thời chính là số thứ tự của nguyên tố đó trong bảng tuần hoàn.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/nuclide-symbol.html" data-category="structure" data-search="03 Nuclide symbol Ký hiệu nguyên tử /ˈnuː.klaɪd ˈsɪm.bəl/ Elements &amp; Structure Nguyên tố &amp; Cấu tạo A notation that displays the chemical symbol, the mass number, and the atomic number all in one place. Là ký hiệu biểu diễn ký hiệu hóa học của nguyên tố cùng số khối A và số hiệu nguyên tử Z của nó.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/nuclide-symbol.svg" alt="Nuclide symbol (Ký hiệu nguyên tử)" loading="lazy">
+          <span class="card-number">#03</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Nguyên tố &amp; Cấu tạo</span>
+            <span class="lang-en-only">Elements &amp; Structure</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Nuclide symbol</h2>
+          <p class="card-title-vi">Ký hiệu nguyên tử</p>
+          <div class="card-ipa">/ˈnuː.klaɪd ˈsɪm.bəl/</div>
+          <p class="card-excerpt lang-en-only">A notation that displays the chemical symbol, the mass number, and the atomic number all in one place.</p>
+          <p class="card-excerpt lang-vi-only">Là ký hiệu biểu diễn ký hiệu hóa học của nguyên tố cùng số khối A và số hiệu nguyên tử Z của nó.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/isotope.html" data-category="isotopes" data-search="04 Isotope Đồng vị /ˈaɪsəˌtoʊp/ Isotopes &amp; Mass Đồng vị &amp; Khối lượng One of two or more atoms of a particular element that have the same number of protons, but different numbers of neutrons in their nuclei. Một trong hai hay nhiều nguyên tử của một nguyên tố nhất định, có cùng số proton nhưng số neutron trong hạt nhân lại khác nhau.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/isotope.svg" alt="Isotope (Đồng vị)" loading="lazy">
+          <span class="card-number">#04</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Đồng vị &amp; Khối lượng</span>
+            <span class="lang-en-only">Isotopes &amp; Mass</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Isotope</h2>
+          <p class="card-title-vi">Đồng vị</p>
+          <div class="card-ipa">/ˈaɪsəˌtoʊp/</div>
+          <p class="card-excerpt lang-en-only">One of two or more atoms of a particular element that have the same number of protons, but different numbers of neutrons in their nuclei.</p>
+          <p class="card-excerpt lang-vi-only">Một trong hai hay nhiều nguyên tử của một nguyên tố nhất định, có cùng số proton nhưng số neutron trong hạt nhân lại khác nhau.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/stable-isotope.html" data-category="isotopes" data-search="05 Stable isotope Đồng vị bền /ˌsteɪ.bəl ˈaɪ.sə.təʊp/ Isotopes &amp; Mass Đồng vị &amp; Khối lượng An isotope for which no radioactive decay has been experimentally detected. Là đồng vị mà thực nghiệm chưa phát hiện được sự phân rã phóng xạ.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/stable-isotope.svg" alt="Stable isotope (Đồng vị bền)" loading="lazy">
+          <span class="card-number">#05</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Đồng vị &amp; Khối lượng</span>
+            <span class="lang-en-only">Isotopes &amp; Mass</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Stable isotope</h2>
+          <p class="card-title-vi">Đồng vị bền</p>
+          <div class="card-ipa">/ˌsteɪ.bəl ˈaɪ.sə.təʊp/</div>
+          <p class="card-excerpt lang-en-only">An isotope for which no radioactive decay has been experimentally detected.</p>
+          <p class="card-excerpt lang-vi-only">Là đồng vị mà thực nghiệm chưa phát hiện được sự phân rã phóng xạ.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/unstable-isotope.html" data-category="isotopes" data-search="06 Unstable isotope Đồng vị không bền /ʌnˌsteɪ.bəl ˈaɪ.sə.təʊp/ Isotopes &amp; Mass Đồng vị &amp; Khối lượng An isotope that is unstable and undergoes conversion into a different, more stable isotope. Là các đồng vị của cùng một nguyên tố hóa học có hạt nhân kém ổn định, sẽ tự phân rã theo thời gian, phát ra bức xạ và biến đổi thành hạt nhân khác.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/unstable-isotope.svg" alt="Unstable isotope (Đồng vị không bền)" loading="lazy">
+          <span class="card-number">#06</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Đồng vị &amp; Khối lượng</span>
+            <span class="lang-en-only">Isotopes &amp; Mass</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Unstable isotope</h2>
+          <p class="card-title-vi">Đồng vị không bền</p>
+          <div class="card-ipa">/ʌnˌsteɪ.bəl ˈaɪ.sə.təʊp/</div>
+          <p class="card-excerpt lang-en-only">An isotope that is unstable and undergoes conversion into a different, more stable isotope.</p>
+          <p class="card-excerpt lang-vi-only">Là các đồng vị của cùng một nguyên tố hóa học có hạt nhân kém ổn định, sẽ tự phân rã theo thời gian, phát ra bức xạ và biến đổi thành hạt nhân khác.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/relative-atomic-mass.html" data-category="isotopes" data-search="07 Relative atomic mass Nguyên tử khối /ˌrel.ə.tɪv əˈtɒm.ɪk ˈmæs/ Isotopes &amp; Mass Đồng vị &amp; Khối lượng The mass of a specific isotope of a particular chemical element, usually expressed in atomic mass units (amu). Khối lượng của một đồng vị cụ thể thuộc một nguyên tố hóa học nhất định, thường được biểu thị bằng đơn vị khối lượng nguyên tử.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/relative-atomic-mass.svg" alt="Relative atomic mass (Nguyên tử khối)" loading="lazy">
+          <span class="card-number">#07</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Đồng vị &amp; Khối lượng</span>
+            <span class="lang-en-only">Isotopes &amp; Mass</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Relative atomic mass</h2>
+          <p class="card-title-vi">Nguyên tử khối</p>
+          <div class="card-ipa">/ˌrel.ə.tɪv əˈtɒm.ɪk ˈmæs/</div>
+          <p class="card-excerpt lang-en-only">The mass of a specific isotope of a particular chemical element, usually expressed in atomic mass units (amu).</p>
+          <p class="card-excerpt lang-vi-only">Khối lượng của một đồng vị cụ thể thuộc một nguyên tố hóa học nhất định, thường được biểu thị bằng đơn vị khối lượng nguyên tử.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/melting-point.html" data-category="properties" data-search="08 Melting point Nhiệt độ nóng chảy /ˈmel.tɪŋ ˌpɔɪnt/ Properties Tính chất The temperature at which a substance melts. Là nhiệt độ mà khi đạt tới ngưỡng đó thì quá trình nóng chảy của một chất xảy ra.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb" src="assets/images/melting-point.png" alt="Melting point (Nhiệt độ nóng chảy)" loading="lazy">
+          <span class="card-number">#08</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Tính chất</span>
+            <span class="lang-en-only">Properties</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Melting point</h2>
+          <p class="card-title-vi">Nhiệt độ nóng chảy</p>
+          <div class="card-ipa">/ˈmel.tɪŋ ˌpɔɪnt/</div>
+          <p class="card-excerpt lang-en-only">The temperature at which a substance melts.</p>
+          <p class="card-excerpt lang-vi-only">Là nhiệt độ mà khi đạt tới ngưỡng đó thì quá trình nóng chảy của một chất xảy ra.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/boiling-point.html" data-category="properties" data-search="09 Boiling point Nhiệt độ sôi /ˈbɔɪ.lɪŋ pɔɪnt/ Properties Tính chất The temperature at which something boils. Nhiệt độ ở thời điểm khi thứ gì đó sôi.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb" src="assets/images/boiling-point.png" alt="Boiling point (Nhiệt độ sôi)" loading="lazy">
+          <span class="card-number">#09</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Tính chất</span>
+            <span class="lang-en-only">Properties</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Boiling point</h2>
+          <p class="card-title-vi">Nhiệt độ sôi</p>
+          <div class="card-ipa">/ˈbɔɪ.lɪŋ pɔɪnt/</div>
+          <p class="card-excerpt lang-en-only">The temperature at which something boils.</p>
+          <p class="card-excerpt lang-vi-only">Nhiệt độ ở thời điểm khi thứ gì đó sôi.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/atomic-structure.html" data-category="structure" data-search="10 Atomic structure Mô hình cấu tạo nguyên tử /əˈtɒm.ɪk ˈstrʌk.tʃər/ Elements &amp; Structure Nguyên tố &amp; Cấu tạo A scientific representation used to describe the structure, composition, and behavior of an atom. Mô hình khoa học dùng để mô tả cấu trúc, vị trí và tính chất của nguyên tử.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/atomic-structure.svg" alt="Atomic structure (Mô hình cấu tạo nguyên tử)" loading="lazy">
+          <span class="card-number">#10</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Nguyên tố &amp; Cấu tạo</span>
+            <span class="lang-en-only">Elements &amp; Structure</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Atomic structure</h2>
+          <p class="card-title-vi">Mô hình cấu tạo nguyên tử</p>
+          <div class="card-ipa">/əˈtɒm.ɪk ˈstrʌk.tʃər/</div>
+          <p class="card-excerpt lang-en-only">A scientific representation used to describe the structure, composition, and behavior of an atom.</p>
+          <p class="card-excerpt lang-vi-only">Mô hình khoa học dùng để mô tả cấu trúc, vị trí và tính chất của nguyên tử.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/mass-spectrometry.html" data-category="isotopes" data-search="11 Mass spectrometry Phương pháp phổ khối lượng /ˌmæs spekˈtrɒm.ə.tri/ Isotopes &amp; Mass Đồng vị &amp; Khối lượng A method to ionize, measure and compare the mass and the electrical charge of ions. Kỹ thuật phân tách ion và đo đạc tỉ lệ khối lượng trên điện tích của ion.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/mass-spectrometry.svg" alt="Mass spectrometry (Phương pháp phổ khối lượng)" loading="lazy">
+          <span class="card-number">#11</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Đồng vị &amp; Khối lượng</span>
+            <span class="lang-en-only">Isotopes &amp; Mass</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Mass spectrometry</h2>
+          <p class="card-title-vi">Phương pháp phổ khối lượng</p>
+          <div class="card-ipa">/ˌmæs spekˈtrɒm.ə.tri/</div>
+          <p class="card-excerpt lang-en-only">A method to ionize, measure and compare the mass and the electrical charge of ions.</p>
+          <p class="card-excerpt lang-vi-only">Kỹ thuật phân tách ion và đo đạc tỉ lệ khối lượng trên điện tích của ion.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/synthetic-element.html" data-category="structure" data-search="12 Synthetic element Nguyên tố tổng hợp /sɪnˌθɛt.ɪk ˈɛl.ə.mənt/ Elements &amp; Structure Nguyên tố &amp; Cấu tạo A chemical element that does not occur naturally on Earth and is produced artificially by human manipulation of atomic nuclei. Nguyên tố hóa học không có sẵn trong tự nhiên, được con người tạo ra nhân tạo thông qua các phản ứng hạt nhân.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb is-diagram" src="assets/diagrams/synthetic-element.svg" alt="Synthetic element (Nguyên tố tổng hợp)" loading="lazy">
+          <span class="card-number">#12</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Nguyên tố &amp; Cấu tạo</span>
+            <span class="lang-en-only">Elements &amp; Structure</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Synthetic element</h2>
+          <p class="card-title-vi">Nguyên tố tổng hợp</p>
+          <div class="card-ipa">/sɪnˌθɛt.ɪk ˈɛl.ə.mənt/</div>
+          <p class="card-excerpt lang-en-only">A chemical element that does not occur naturally on Earth and is produced artificially by human manipulation of atomic nuclei.</p>
+          <p class="card-excerpt lang-vi-only">Nguyên tố hóa học không có sẵn trong tự nhiên, được con người tạo ra nhân tạo thông qua các phản ứng hạt nhân.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/physical-property.html" data-category="properties" data-search="13 Physical property Tính chất vật lý /ˈfɪz.ɪ.kəl ˈprɒp.ə.ti/ Properties Tính chất Any characteristic of a material that can be observed or measured without changing the substance’s chemical identity and is used to describe matter and distinguish different materials from one another without performing a chemical reaction. Tính chất vật lý là bất kỳ đặc điểm nào của vật chất có thể quan sát hoặc đo lường được mà không làm thay đổi bản chất hóa học của chất đó, dùng để mô tả vật chất và phân biệt các vật liệu khác nhau mà không cần thực hiện phản ứng hóa học.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb" src="assets/images/physical-property.png" alt="Physical property (Tính chất vật lý)" loading="lazy">
+          <span class="card-number">#13</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Tính chất</span>
+            <span class="lang-en-only">Properties</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Physical property</h2>
+          <p class="card-title-vi">Tính chất vật lý</p>
+          <div class="card-ipa">/ˈfɪz.ɪ.kəl ˈprɒp.ə.ti/</div>
+          <p class="card-excerpt lang-en-only">Any characteristic of a material that can be observed or measured without changing the substance’s chemical identity and is used to describe matter and distinguish different materials from one another without performing a chemical reaction.</p>
+          <p class="card-excerpt lang-vi-only">Tính chất vật lý là bất kỳ đặc điểm nào của vật chất có thể quan sát hoặc đo lường được mà không làm thay đổi bản chất hóa học của chất đó, dùng để mô tả vật chất và phân biệt các vật liệu khác nhau mà không cần thực hiện phản ứng hóa học.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+      <a class="term-card" href="terms/chemical-property.html" data-category="properties" data-search="14 Chemical property Tính chất hóa học /ˈkem.ɪ.kəl ˈprɒp.ə.ti/ Properties Tính chất A characteristic of a substance that can only be observed or measured by changing its chemical identity and describes the potential of a substance to undergo a specific chemical reaction to form new substances. Tính chất hóa học là đặc tính của một chất mà chỉ có thể quan sát hoặc đo lường được bằng cách làm thay đổi bản chất hóa học của chính chất đó, mô tả khả năng tiềm tàng của một chất trong việc tham gia một phản ứng hóa học cụ thể để tạo ra các chất mới.">
+        <div class="card-thumb-wrap">
+          <img class="card-thumb" src="assets/images/chemical-property.png" alt="Chemical property (Tính chất hóa học)" loading="lazy">
+          <span class="card-number">#14</span>
+          <span class="card-cat-badge">
+            <span class="lang-vi-only">Tính chất</span>
+            <span class="lang-en-only">Properties</span>
+          </span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title-en">Chemical property</h2>
+          <p class="card-title-vi">Tính chất hóa học</p>
+          <div class="card-ipa">/ˈkem.ɪ.kəl ˈprɒp.ə.ti/</div>
+          <p class="card-excerpt lang-en-only">A characteristic of a substance that can only be observed or measured by changing its chemical identity and describes the potential of a substance to undergo a specific chemical reaction to form new substances.</p>
+          <p class="card-excerpt lang-vi-only">Tính chất hóa học là đặc tính của một chất mà chỉ có thể quan sát hoặc đo lường được bằng cách làm thay đổi bản chất hóa học của chính chất đó, mô tả khả năng tiềm tàng của một chất trong việc tham gia một phản ứng hóa học cụ thể để tạo ra các chất mới.</p>
+          <div class="card-footer">
+            <span>Xem minh họa &amp; chi tiết</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+    </section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <h3>Không tìm thấy thuật ngữ phù hợp</h3>
+      <p>Hãy thử nhập từ khóa khác hoặc đặt lại bộ lọc để xem toàn bộ 14 thuật ngữ.</p>
+      <button id="reset-filters" type="button" class="btn btn-primary">Xem tất cả thuật ngữ</button>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span>Dự án ESL Môn Hóa học – Khối 10 · Chương 1: Cấu tạo nguyên tử</span>
+      <span>14 thuật ngữ song ngữ Anh – Việt · <a href="handbook.html">Xem &amp; In Sổ tay PDF</a></span>
+    </div>
+  </footer>
+  <div id="about-team-modal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">Nhóm thực hiện</span>
+          <h2 id="about-modal-title" class="modal-title">Về chúng tôi — Nhóm làm bài</h2>
+          <p class="modal-subtitle">Dự án ESL Môn Hóa học – Khối 10 · Chương 1: Cấu tạo nguyên tử</p>
+        </div>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="Đóng cửa sổ">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="team-leader-card">
+          <span class="team-avatar is-leader" aria-hidden="true">TN</span>
+          <div class="team-leader-info">
+            <span class="team-role-badge">Trưởng nhóm</span>
+            <div class="team-leader-name">Nguyễn Thảo Nguyên</div>
+          </div>
+        </div>
+
+        <div class="team-section-label">Thành viên (8)</div>
+        <ul class="team-members-grid">
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">BL</span>
+            <span class="team-member-name">Nguyễn Bảo Linh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">HB</span>
+            <span class="team-member-name">Nguyễn Cao Hoàng Bách</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">AK</span>
+            <span class="team-member-name">Nguyễn Anh Khôi</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">QC</span>
+            <span class="team-member-name">Bùi Lê Quỳnh Chi</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">DK</span>
+            <span class="team-member-name">Trần Duy Khánh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">NA</span>
+            <span class="team-member-name">Trần Ngọc Ánh</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">TH</span>
+            <span class="team-member-name">Vũ Hải Trung Hiếu</span>
+          </li>
+          <li class="team-member-item">
+            <span class="team-avatar" aria-hidden="true">TN</span>
+            <span class="team-member-name">Hoàng Bách Thảo Nguyên</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-modal-close>Đóng</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/terms-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
