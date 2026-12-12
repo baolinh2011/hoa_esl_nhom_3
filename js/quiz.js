@@ -174,6 +174,34 @@
       .replace(/"/g, "&quot;");
   }
 
+  var SUP_MAP = {
+    "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4",
+    "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "ᴬ": "A"
+  };
+
+  var SUB_MAP = {
+    "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4",
+    "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "Z": "Z"
+  };
+
+  function decodeChars(text, map) {
+    return text.split("").map(function (ch) { return map[ch] || ch; }).join("");
+  }
+
+  function formatText(str) {
+    var safe = escapeHtml(str);
+    return safe.replace(/([⁰¹²³⁴⁵⁶⁷⁸⁹ᴬ]+)(?:_([Z₀₁₂₃₄₅₆₇₈₉]+)|([₀₁₂₃₄₅₆₇₈₉]+))\s*([A-Z][a-z]?)/g, function (_, sup, subUnderscore, subPlain, sym) {
+      var mass = decodeChars(sup, SUP_MAP);
+      var atomic = decodeChars(subUnderscore || subPlain, SUB_MAP);
+      return (
+        '<span class="nuclide-txt">' +
+          '<span class="nuclide-txt-nums"><span>' + mass + "</span><span>" + atomic + "</span></span>" +
+          '<span class="nuclide-txt-sym">' + sym + "</span>" +
+        "</span>"
+      );
+    });
+  }
+
   function shuffleArray(list) {
     var copy = list.slice();
     for (var i = copy.length - 1; i > 0; i--) {
@@ -220,7 +248,7 @@
           return (
             '<button type="button" class="' + cls + '" data-option-idx="' + idx + '"' + disabledAttr + ">" +
               '<span class="option-letter">' + LETTERS[idx] + "</span>" +
-              '<span class="option-text">' + escapeHtml(opt) + "</span>" +
+              '<span class="option-text">' + formatText(opt) + "</span>" +
             "</button>"
           );
         })
@@ -236,8 +264,8 @@
         feedbackHtml =
           '<div class="' + fbCls + '" role="status" aria-live="polite">' +
             '<div class="quiz-feedback-title">' + fbTitle + "</div>" +
-            '<p class="quiz-feedback-text">' + escapeHtml(q.explanationVi) + "</p>" +
-            '<p class="quiz-feedback-en">' + escapeHtml(q.explanationEn) + "</p>" +
+            '<p class="quiz-feedback-text">' + formatText(q.explanationVi) + "</p>" +
+            '<p class="quiz-feedback-en">' + formatText(q.explanationEn) + "</p>" +
             '<div class="quiz-feedback-footer">' +
               '<a class="quiz-term-link" href="terms/' + escapeHtml(q.termSlug) + '.html">Xem lại thuật ngữ: ' + escapeHtml(q.termLabel) + " ↗</a>" +
               '<button type="button" class="btn btn-primary" id="quiz-next-btn">' + nextLabel + "</button>" +
@@ -261,8 +289,8 @@
           "</div>" +
           '<article class="quiz-card">' +
             '<span class="cat-pill" style="margin-bottom: 12px; display: inline-block;">Kiến thức căn bản · Basic Level</span>' +
-            '<h2 class="quiz-question-vi">' + escapeHtml(q.questionVi) + "</h2>" +
-            '<p class="quiz-question-en">' + escapeHtml(q.questionEn) + "</p>" +
+            '<h2 class="quiz-question-vi">' + formatText(q.questionVi) + "</h2>" +
+            '<p class="quiz-question-en">' + formatText(q.questionEn) + "</p>" +
             '<div class="quiz-options">' + optionsHtml + "</div>" +
             feedbackHtml +
           "</article>" +
@@ -339,11 +367,11 @@
                 '<span class="quiz-review-num">Câu ' + (idx + 1) + "</span>" +
                 '<span class="quiz-review-status">' + statusText + "</span>" +
               "</div>" +
-              '<div class="quiz-review-q">' + escapeHtml(q.questionVi) + "</div>" +
+              '<div class="quiz-review-q">' + formatText(q.questionVi) + "</div>" +
               '<div class="quiz-review-ans">' +
                 (item.isCorrect
-                  ? "<span>Đáp án: <strong>" + escapeHtml(correctAnswer) + "</strong></span>"
-                  : "<span>Bạn chọn: <strong>" + escapeHtml(yourAnswer) + "</strong> · Đáp án đúng: <strong>" + escapeHtml(correctAnswer) + "</strong></span>") +
+                  ? "<span>Đáp án: <strong>" + formatText(correctAnswer) + "</strong></span>"
+                  : "<span>Bạn chọn: <strong>" + formatText(yourAnswer) + "</strong> · Đáp án đúng: <strong>" + formatText(correctAnswer) + "</strong></span>") +
               "</div>" +
               '<a class="quiz-term-link" href="terms/' + escapeHtml(q.termSlug) + '.html">Ôn lại: ' + escapeHtml(q.termLabel) + " →</a>" +
             "</li>"

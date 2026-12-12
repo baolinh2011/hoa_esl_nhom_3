@@ -23,7 +23,10 @@
     <rect width="276" height="288" rx="16" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
     <rect width="276" height="46" rx="16" fill="#D97706"/>
     <rect y="30" width="276" height="16" fill="#D97706"/>
-    <text x="138" y="29" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Tritium (³₁H)</text>
+    <text x="156" y="29" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Tritium (</text>
+    <text x="165" y="20" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="165" y="31" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="167" y="29" text-anchor="start" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">H)</text>
 
     <!-- Atom with unstable pulse ring -->
     <g transform="translate(138, 140)">
@@ -63,7 +66,10 @@
     <rect width="276" height="288" rx="16" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
     <rect width="276" height="46" rx="16" fill="#059669"/>
     <rect y="30" width="276" height="16" fill="#059669"/>
-    <text x="138" y="29" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Helium-3 (³₂He)</text>
+    <text x="156" y="29" text-anchor="end" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Helium-3 (</text>
+    <text x="165" y="20" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="165" y="31" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="167" y="29" text-anchor="start" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">He)</text>
 
     <!-- Atom Diagram -->
     <g transform="translate(138, 140)">
@@ -86,6 +92,6 @@
 
   <!-- Footer Banner -->
   <rect x="46" y="404" width="708" height="50" rx="12" fill="#0F172A"/>
-  <text x="400" y="426" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Tritium (³₁H) decays over time into Helium-3 (³₂He)</text>
+  <text x="400" y="426" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Tritium (1p, 2n) decays over time into Helium-3 (2p, 1n)</text>
   <text x="400" y="444" text-anchor="middle" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Tritium là đồng vị không bền của hydrogen, tự phân rã biến đổi thành hạt nhân khác</text>
 </svg>

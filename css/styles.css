@@ -834,6 +834,30 @@ button {
   line-height: 1;
 }
 
+.nuclide-txt {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: -0.1em;
+  gap: 0.08em;
+  line-height: 1;
+  font-weight: inherit;
+  white-space: nowrap;
+}
+
+.nuclide-txt-nums {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  font-size: 0.62em;
+  line-height: 0.92;
+  font-weight: 700;
+}
+
+.nuclide-txt-sym {
+  line-height: 1;
+}
+
 /* Sources & Related Terms */
 .meta-two-col {
   display: grid;
